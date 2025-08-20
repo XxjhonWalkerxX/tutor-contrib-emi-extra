@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+include requirements.txt
+recursive-include openedx_emi_extra *.py
+recursive-include tutor_emi_extra *.py

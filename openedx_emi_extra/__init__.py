@@ -1,0 +1,1 @@
+default_app_config = "openedx_emi_extra.apps.OpenedxEmiExtraConfig" 
